@@ -18,5 +18,32 @@
       "title": "Благодетель",
       "added": "2026-12-09"
     }
+  ],
+  "boost": [
+    {
+      "code": "LR-4F3A21",
+      "name": "SerieOneLove",
+      "added": "2026-12-11"
+    },
+    {
+      "code": "LR-FA4549",
+      "name": "H",
+      "added": "2026-12-11"
+    },
+    {
+      "code": "LR-F9DE61",
+      "name": "H",
+      "added": "2026-12-11"
+    },
+    {
+      "code": "LR-6F4F8D",
+      "name": "H",
+      "added": "2026-12-11"
+    },
+    {
+      "code": "LR-CA9A85",
+      "name": "Железный отец Колгрим",
+      "added": "2026-12-11"
+    }
   ]
 }
